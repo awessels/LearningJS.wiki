@@ -2,7 +2,7 @@
 
 ## Hack Reactor Suggested Practice:
 * [Eloquent Js (Ch. 1-6)](http://eloquentjavascript.net/)
-* [Coder Byte Challenges (easy)](http://coderbyte.com/)
+* [Coder Byte Challenges (All easy challenges)](http://coderbyte.com/)
 * [Js Koans Challenges](https://github.com/mrdavidlaing/javascript-koans)
 
 
