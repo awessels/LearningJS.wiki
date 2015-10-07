@@ -15,3 +15,6 @@
 * [Open Source Workshops](http://nodeschool.io/)
 * [Js Short Topic Readings](http://jstherightway.org/#reading)
 * [Proto Night Coding Get Togethers](http://www.meetup.com/Protonight/)
+* [JS Design Patterns](http://addyosmani.com/blog/essentialjsdesignpatterns/)
+* [Structure and Interpretation of Computer Programs](http://www.comp.nus.edu.sg/~cs1101s/sicp/)
+* [Learn JavaScript Book](https://www.gitbook.com/book/gitbookio/javascript/details)
