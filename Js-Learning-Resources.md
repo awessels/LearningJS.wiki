@@ -1,11 +1,11 @@
 #Js Learning Resources
 
-## Hack Reactor Suggested Practice:
+## Bootcamp Suggested Practice:
 * [Eloquent Js (Ch. 1-6)](http://eloquentjavascript.net/)
 * [Coder Byte Challenges (All easy challenges)](http://coderbyte.com/)
 * [Js Koans Challenges](https://github.com/mrdavidlaing/javascript-koans)
-
-
+* [Understand JS Callback Functions and Use Them](http://javascriptissexy.com/understand-javascript-callback-functions-and-use-them/)
+* [Understand JS Closures with Ease](http://javascriptissexy.com/understand-javascript-closures-with-ease/)
 ##Boris Suggested Readings:
 * [Open Source Society Class](https://github.com/open-source-society/computer-science)
 * [Allonge - Functional Programming](https://leanpub.com/javascript-allonge/read)
