@@ -8,6 +8,7 @@
 * [Understand JS Closures with Ease](http://javascriptissexy.com/understand-javascript-closures-with-ease/)
 * [Project Euler](https://projecteuler.net/archives)
 * [Maker Sq Blog](http://blog.makersquare.com/2015/04/25/hacking-makersquare-technical-interview/)
+* [Functional programming exercises](http://reactivex.io/learnrx/)
 
 ##Boris Suggested Readings:
 * [Open Source Society Class](https://github.com/open-source-society/computer-science)
