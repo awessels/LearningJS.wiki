@@ -6,6 +6,8 @@
 * [Js Koans Challenges](https://github.com/mrdavidlaing/javascript-koans)
 * [Understand JS Callback Functions and Use Them](http://javascriptissexy.com/understand-javascript-callback-functions-and-use-them/)
 * [Understand JS Closures with Ease](http://javascriptissexy.com/understand-javascript-closures-with-ease/)
+* [Project Euler](https://projecteuler.net/archives)
+* [Maker Sq Blog](http://blog.makersquare.com/2015/04/25/hacking-makersquare-technical-interview/)
 
 ##Boris Suggested Readings:
 * [Open Source Society Class](https://github.com/open-source-society/computer-science)
