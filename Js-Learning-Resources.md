@@ -23,4 +23,4 @@
 * [Structure and Interpretation of Computer Programs](http://www.comp.nus.edu.sg/~cs1101s/sicp/)
 * [Learn JavaScript Book](https://www.gitbook.com/book/gitbookio/javascript/details)
 * [Interesting Data Structures](https://reddit.com/r/compsci/comments/3noxc3/interesting_data_structures/)
-* [What the heck is the event loop anyway?](https://www.youtube.com/watch?v=8aGhZQkoFbQ)
+* [What the heck is the event loop anyway?***](https://www.youtube.com/watch?v=8aGhZQkoFbQ)
