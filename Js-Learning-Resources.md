@@ -13,7 +13,6 @@
 ##Boris Suggested Readings:
 * [Open Source Society Class](https://github.com/open-source-society/computer-science)
 * [Allonge - Functional Programming](https://leanpub.com/javascript-allonge/read)
-* Understand value versus reference
 * [Node Js](https://github.com/workshopper/learnyounode)
 * [Js Challenges](https://github.com/tcorral/javascript-challenges-book)
 * [Open Source Workshops](http://nodeschool.io/)
