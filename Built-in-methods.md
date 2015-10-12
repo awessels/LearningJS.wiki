@@ -24,6 +24,30 @@
     'strings'.lastIndexOf('i', 2)
     // -> -1  since it starts counting backwards at index of 2 or 'r' 
 
+    localCompare()
+   
+    'string'.length //Returns the length of the string.
+    // -> 6
+
+    'string'.match(regexp) //Used to match a regular expression against a string.
+    var str = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz';
+    var regexp = /[A-E]/gi;
+    var matches_array = str.match(regexp);
+
+    console.log(matches_array);
+    // ['A', 'B', 'C', 'D', 'E', 'a', 'b', 'c', 'd', 'e']
+    // example taken from [Mozilla (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/match)
+
+    str.replace(regexp, newSubStr||function)
+    var re = /apples/gi; //the 'g' stands for global and replaces ALL instances of the regex
+    var str = 'Apples are round, and apples are juicy.';
+    var newstr = str.replace(re, 'oranges');
+    console.log(newstr);  // oranges are round, and oranges are juicy.
+    //More parameters and use cases found here https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replace
+
+
+
+
 
 
 
