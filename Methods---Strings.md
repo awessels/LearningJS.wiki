@@ -18,7 +18,7 @@
 - toString()
 - toUpperCase()
 - valueOf()
-    
+<br/><br/><pre><code>
     
     
     'string'.charAt(0) //returns the character at a the specified index
@@ -97,7 +97,7 @@
     valueOf()
     
 
-
+</code></pre>
 
 
 Much of the language and examples taken from [tutorialspoint](http://www.tutorialspoint.com/javascript/javascript_builtin_functions.htm) and [Mozilla (MDN)](https://developer.mozilla.org/en-US/)
