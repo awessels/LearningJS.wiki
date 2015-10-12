@@ -18,6 +18,7 @@
 - toString()
 - toUpperCase()
 - valueOf()
+
 <br/><br/><pre><code>
     
     
