@@ -19,3 +19,7 @@
     'strings'.indexOf('a')
     // -> -1
 
+    'strings'.lastIndexOf('s') //Returns the index within the String of the last occurrence of the specified value, or -1 if not found.
+    // -> 6
+    'strings'.lastIndexOf('i', 2)
+    // -> -1  since it starts counting backwards at index of 2 or 'r' 
