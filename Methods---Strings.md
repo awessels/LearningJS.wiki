@@ -18,7 +18,7 @@
 - toString()
 - toUpperCase()
 - valueOf()
-
+    
     'string'.charAt(0) //returns the character at a the specified index
     // -> 's'
 
