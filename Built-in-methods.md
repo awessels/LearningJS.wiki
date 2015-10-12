@@ -23,3 +23,8 @@
     // -> 6
     'strings'.lastIndexOf('i', 2)
     // -> -1  since it starts counting backwards at index of 2 or 'r' 
+
+
+
+
+Much of the language taken from [tutorialspoint](http://www.tutorialspoint.com/javascript/javascript_builtin_functions.htm)
