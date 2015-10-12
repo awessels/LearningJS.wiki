@@ -1,9 +1,10 @@
 # Strings
 
+charAt
     'string'.charAt(0) //returns the character at a the specified index
     // -> 's'
 
-
+charCodeAt
     'string'.charCodeAt(0) //Returns a number indicating the Unicode value of the character at the given index.
     // -> 115   's' has a unicode value of 115
 
