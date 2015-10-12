@@ -1,0 +1,3 @@
+- Test driven development
+- Value vs Reference
+- Variable hoisting
