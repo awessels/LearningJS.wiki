@@ -3,7 +3,7 @@ Welcome to the LearningJS wiki!
 high level roadmap:
 
 1. javascript types, language features
-2. algorithms, functional iterators, recursion
+2. algorithms, functional iterators, recursion, sync vs. async
 3. design patterns (classes, etc.)
 4. frontend basics (html, css, js running in a web page)
   - creating a layout with html and css (and the box model)
