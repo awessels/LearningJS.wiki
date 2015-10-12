@@ -36,7 +36,7 @@
 
     console.log(matches_array);
     // ['A', 'B', 'C', 'D', 'E', 'a', 'b', 'c', 'd', 'e']
-    // example taken from [Mozilla (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/match)
+  
 
     str.replace(regexp, newSubStr||function)
     var re = /apples/gi; //the 'g' stands for global and replaces ALL instances of the regex
@@ -51,4 +51,4 @@
 
 
 
-Much of the language taken from [tutorialspoint](http://www.tutorialspoint.com/javascript/javascript_builtin_functions.htm)
+Much of the language and examples taken from [tutorialspoint](http://www.tutorialspoint.com/javascript/javascript_builtin_functions.htm) and [Mozilla (MDN)](https://developer.mozilla.org/en-US/)
