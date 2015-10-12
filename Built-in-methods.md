@@ -27,7 +27,10 @@
     // -> -1  since it starts counting backwards at index of 2 or 'r' 
 
 
-    localCompare()
+    'c'.localCompare('a') //Returns an integer indicating whether the referenceStr comes before, after or is equivalent to the compareStr.
+    // -> 2  
+    'a'.localCompare('c')
+    // -> -2
    
 
     'string'.length //Returns the length of the string.
@@ -50,8 +53,29 @@
     console.log(newstr);  // oranges are round, and oranges are juicy.
     //More parameters and use cases found here https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replace
 
+    
+    'abc'.repeat(2) //constructs new string with specified amnt of copies 
+    // -> 'abcabc'
+    
+
+    str.search(regexp) //searched string for regexp. If successful returns index of first match else -1
 
 
+    str.slice(begin slice [,end slice])
+    var str1 = 'The morning is upon us.';
+    var str2 = str1.slice(4, -2);
+    // -> morning is upon u   (cut four from front two from back)
+    // str1.slice(-3); -> returns 'us.'
+
+    
+    split()
+    substr()
+    substring()
+    toLowerCase()
+    toString()
+    toUpperCase()
+    valueOf()
+    
 
 
 
