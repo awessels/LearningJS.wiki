@@ -1,10 +1,10 @@
 # Strings
 
-charAt
+
     'string'.charAt(0) //returns the character at a the specified index
     // -> 's'
 
-charCodeAt
+
     'string'.charCodeAt(0) //Returns a number indicating the Unicode value of the character at the given index.
     // -> 115   's' has a unicode value of 115
 
@@ -20,15 +20,19 @@ charCodeAt
     'strings'.indexOf('a')
     // -> -1
 
+
     'strings'.lastIndexOf('s') //Returns the index within the String of the last occurrence of the specified value, or -1 if not found.
     // -> 6
     'strings'.lastIndexOf('i', 2)
     // -> -1  since it starts counting backwards at index of 2 or 'r' 
 
+
     localCompare()
    
+
     'string'.length //Returns the length of the string.
     // -> 6
+
 
     'string'.match(regexp) //Used to match a regular expression against a string.
     var str = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz';
