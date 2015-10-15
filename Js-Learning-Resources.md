@@ -12,6 +12,7 @@
 * [Maker Sq Admissions](https://makersquare.gitbooks.io/preparing-for-makersquare/content/)
 * Reproduce underscore functions
 * [Chatbuilder](http://chatbuilder.hackreactor.com/chatbuilder.html?=&username=Aaron)
+* [5 months to Hackreactor](http://www.youhavetolearncomputers.com/blog/2015/3/14/javascript-learnings-from-0-to-hack-reactor-in-5-months)
 
 ##Boris Suggested Readings:
 * [Open Source Society Class](https://github.com/open-source-society/computer-science)
