@@ -10,6 +10,8 @@
 * [Maker Sq Blog](http://blog.makersquare.com/2015/04/25/hacking-makersquare-technical-interview/)
 * [Functional programming exercises](http://reactivex.io/learnrx/)
 * [Maker Sq Admissions](https://makersquare.gitbooks.io/preparing-for-makersquare/content/)
+* Reproduce underscore functions
+* [Chatbuilder](http://chatbuilder.hackreactor.com/chatbuilder.html?=&username=Aaron)
 
 ##Boris Suggested Readings:
 * [Open Source Society Class](https://github.com/open-source-society/computer-science)
