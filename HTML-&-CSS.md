@@ -28,3 +28,6 @@
 selector {
     property: value;
 }
+/*I'm a comment!*/
+hex color palette
+em instead of px the same across screen sizes
