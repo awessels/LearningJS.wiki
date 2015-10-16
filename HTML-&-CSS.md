@@ -23,3 +23,8 @@
 <div>
 <span> tags only elements between span blocks
 <link type= 'text/css' rel='stylesheet' href='file.css' /> goes in head
+
+# CSS
+selector {
+    property: value;
+}
