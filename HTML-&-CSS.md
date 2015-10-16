@@ -31,3 +31,8 @@ selector {
 /*I'm a comment!*/
 hex color palette
 em instead of px the same across screen sizes
+border-radius - rounds corners of border
+* {color: red} selects every element on pg
+div > p { /* Some CSS */ } grabs only direct children of element with nothing in between
+<tab class='name'> .name {css}
+<tab id='name'> #name {css}
