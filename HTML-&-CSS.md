@@ -1,5 +1,5 @@
 # HTML
-
+<!DOCTYPE html>
 <html>
 <head>
 <title>
@@ -36,3 +36,7 @@ border-radius - rounds corners of border
 div > p { /* Some CSS */ } grabs only direct children of element with nothing in between
 <tab class='name'> .name {css}
 <tab id='name'> #name {css}
+selector:pseudo-class_selector {
+    property: value;
+}
+hover, visited, first-child, nth-child(#)
