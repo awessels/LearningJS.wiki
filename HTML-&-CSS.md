@@ -40,3 +40,26 @@ selector:pseudo-class_selector {
     property: value;
 }
 hover, visited, first-child, nth-child(#)
+
+https://s3.amazonaws.com/codecademy-blog/assets/ae09140c.png
+
+tag {display: block, inline-block, inline, none}
+
+
+margin-top: /*some value*/
+margin-right: /*some value*/
+margin-bottom: /*some value*/
+margin-left: /*some-value*/  
+
+OR 
+
+margin: 1px 2px 3px 4px
+
+tag {float: right or left} (moves image to R or L)
+tag {clear: R L or both} (clears image so doesnt hit other images on pg)
+
+The first type of positioning is absolute positioning. When an element is set to position: absolute, it's then positioned in relation to the first parent element it has that doesn't have position: static. If there's no such element, the element with position: absolute gets positioned relative to <html>. AKA moves in relation to parent object!!
+
+Relative positioning is more straightforward: it tells the element to move relative to where it would have landed if it just had the default static positioning.
+
+Fixed positions --> glues object to screen so as scroll stays in same spot
