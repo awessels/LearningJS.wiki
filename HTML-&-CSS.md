@@ -1,13 +1,13 @@
 # HTML
-* <!DOCTYPE html>
-* <html>
-* <head>
-* <title>
-* <body>
-* <h1> (through 6)
-* <p> paragraph
-* <a href = "link.com" > txt user sees </a>
-* <img src="url" /> img
+    <!DOCTYPE html>
+    <html>
+<head>
+<title>
+<body>
+<h1> (through 6)
+<p> paragraph
+<a href = "link.com" > txt user sees </a>
+<img src="url" /> img
 <a href="website URL"><img src="picture URL" /></a>
 <ol> ordered list
 <li> list element
