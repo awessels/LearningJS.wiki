@@ -7,7 +7,7 @@
     <h1> (through 6)
     <p> paragraph
     <a href = "link.com" > txt user sees </a>
-    <img src="url" /> img
+    <img src="url" alt="photo description">
     <a href="website URL"><img src="picture URL" /></a>
     <ol> ordered list
     <li> list element
