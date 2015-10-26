@@ -28,7 +28,7 @@
     <input type="text" placeholder="cat photo URL">  :: takes user input
   </form>
   
-  _________________ Freecodecamp Example w/ form and checkboxes:
+  Freecodecamp Example w/ form and checkboxes:
   <form action="/submit-cat-photo">
     <label><input type="radio" name="indoor-outdoor"> Indoor</label>
     <label><input type="radio" name="indoor-outdoor"> Outdoor</label>
