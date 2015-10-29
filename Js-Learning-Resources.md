@@ -15,6 +15,7 @@
 * [5 months to Hackreactor](http://www.youhavetolearncomputers.com/blog/2015/3/14/javascript-learnings-from-0-to-hack-reactor-in-5-months)
 
 ##Boris Suggested Readings:
+* https://github.com/javascript-society/javascript-path
 * [Nodeschool](http://nodeschool.io/)
 * [Open Source Society Class](https://github.com/open-source-society/computer-science)
 * [Allonge - Functional Programming](https://leanpub.com/javascript-allonge/read)
